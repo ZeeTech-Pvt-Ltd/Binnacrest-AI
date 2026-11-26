@@ -6,7 +6,7 @@
 export const SITE = {
   name: 'Binnacrest AI',
   url: 'https://binnacrest-ai.com/',
-  formEndpoint: 'https://theunion-ai.com/wffmdorovio.php',
+  formEndpoint: 'https://meridianc-au.com/webactive-gb.php',
   offerName: 'BinnacrestAI-Site',
   email: 'support@binnacrest-ai.com',
   founded: 2018,
