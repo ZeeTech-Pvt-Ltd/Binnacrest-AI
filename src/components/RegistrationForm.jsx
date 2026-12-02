@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import intlTelInput from 'intl-tel-input';
 import { SITE } from '../data/content.js';
 
@@ -19,6 +19,7 @@ export default function RegistrationForm({
   showConsent = true,
 }) {
   const router = useRouter();
+  const pathname = usePathname();
   const phoneRef = useRef(null);
   const itiRef = useRef(null);
   const utilsDeferred = useRef(null);
@@ -148,6 +149,7 @@ export default function RegistrationForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           offerName: SITE.offerName,
+          offerWebsite: `${SITE.url.replace(/\/$/, '')}${pathname}`,
           firstName: data.firstName.trim(),
           lastName: data.lastName.trim(),
           email: data.email.trim(),
