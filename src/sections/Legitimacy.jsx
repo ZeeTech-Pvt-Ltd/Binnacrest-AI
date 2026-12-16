@@ -13,7 +13,7 @@ export default function Legitimacy() {
               <h2>{LEGITIMACY.title}</h2>
               <p>{LEGITIMACY.lead}</p>
               <p className="legitimacy__closing">{LEGITIMACY.closing}</p>
-              <Link className="btn btn--gold" href="/sign-up">
+              <Link className="btn btn--gold" href="https://vectorai360.com">
                 {LEGITIMACY.ctaLabel}
               </Link>
             </Reveal>

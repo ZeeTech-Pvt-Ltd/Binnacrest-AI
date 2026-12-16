@@ -148,12 +148,14 @@ export default function RegistrationForm({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          offerName: SITE.offerName,
-          offerWebsite: `${SITE.url.replace(/\/$/, '')}${pathname}`,
+          email: data.email.trim(),
           firstName: data.firstName.trim(),
           lastName: data.lastName.trim(),
-          email: data.email.trim(),
           phone,
+          offerName: SITE.offerName,
+          custom1: SITE.url,
+          custom2: `${SITE.url.replace(/\/$/, '')}${pathname}`,
+          custom3: 'a',
         }),
       });
       if (!res.ok) {
