@@ -299,14 +299,14 @@ button {
   }
 }
 
-/* Tablet range: logo, Sign Up and burger spread with equal gaps between them. */
+/* Tablet range: logo stays left, Sign Up and burger sit together on the right. */
 @media (min-width: 450px) and (max-width: 1015px) {
   .header__inner {
-    justify-content: space-between;
-    gap: 8px;
+    justify-content: flex-start;
+    gap: 12px;
   }
   .header__actions {
-    margin-left: 0;
+    margin-left: auto;
   }
 }
 
