@@ -2057,8 +2057,12 @@ button {
 
 .thankyou {
   text-align: center;
+}
+
+/* Constrain the content column, not the section: a max-width on the section
+   made the shared 92vw .container stick out of it and scroll the page. */
+.thankyou .container {
   max-width: 640px;
-  margin: 0 auto;
 }
 
 .thankyou__check {
